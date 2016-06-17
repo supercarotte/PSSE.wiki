@@ -38,15 +38,15 @@ Resource files can be obtained from 2 locations:
   * using [JK's Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/)
     1. _Download JKSM's cia and install it (you'll need a CFW and a cia manager)._
     2. _Launch it, select "SD/CIA" > "Pokemon Shuffle" > "Export Extdata" > "new" > name it whatever you want._
-    3. _It'll be located in "JKSV/Extdata/Pokemon Shuffle/<whatever you named it>/arc._
+    3. _It'll be located in "JKSV/Extdata/Pokemon Shuffle/[whatever you named it]/arc._
   * using SaveDataFilter (no link because it's an official SDK tool)
     1. _Download SDF's cia and install it (you'll need a CFW and a cia manager)._
     2. _Launch it, press Right to go to "Ext" tab and search for the "00001410" folder._
-    3. _Press Y to export it to your SD card. It'll be located in SD:/filer/ExtData/<date>/00001410/arc._
+    3. _Press Y to export it to your SD card. It'll be located in SD:/filer/ExtData/[date]/00001410/arc._
   * using [Mr Cheeze's Extdata dump](https://dl.dropboxusercontent.com/u/183608682/extdata_dump.zip)
     1. _Download the archive and extract it into your /3ds folder._
     2. _Launch HBL, select extdata dump > "Dump all extdata to sd card" and let it do its job._
-    3. _Your files will be located into "<extdata_dump.3dsx folder>/dumps/00001410/arc"._
+    3. _Your files will be located into "[extdata_dump.3dsx folder]/dumps/00001410/arc"._
 
 2. Keep the "arc" folder, in which you'll find a bunch of files with hexadecimal names. Stick your SD card in your computer or use Nintendo's microSD management app to transfer it.
 
