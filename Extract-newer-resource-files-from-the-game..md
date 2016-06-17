@@ -31,31 +31,36 @@ Resource files can be obtained from 2 locations:
   1. _in the archive, launch PackHack/Setup.exe to be able to use the tool,_
   2. _then put the game's cxi in the PackHack folder and launch HackingToolkit3DS.exe_
   3. _type "cxi" then "0004000000141000"
-3. Keep the "DecryptedRomFS" folder, in which you'll find a bunch of files with hexadecimal names.
+3. Keep the "DecryptedRomFS" folder, in which you'll find a bunch of files with hexadecimal names. Stick your SD card in your computer or use Nintendo's microSD management app to transfer it.
 
 ####Extdata
 1. Dump the game's extdata
   * using [JK's Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/)
     1. _Download JKSM's cia and install it (you'll need a CFW and a cia manager)._
     2. _Launch it, select "SD/CIA" > "Pokemon Shuffle" > "Export Extdata" > "new" > name it whatever you want._
-    3. _Connect your SD card to your computer or use Nintendo's microSD management to copy your extdata, it's located in "JKSV/Extdata/Pokemon Shuffle/<whatever you named it>/arc._    
+    3. _It'll be located in "JKSV/Extdata/Pokemon Shuffle/<whatever you named it>/arc._
+  * using SaveDataFilter (no link because it's an official SDK tool)
+    1. _Download SDF's cia and install it (you'll need a CFW and a cia manager)._
+    2. _Launch it, press Right to go to "Ext" tab and search for the "00001410" folder._
+    3. _Press Y to export it to your SD card. It'll be located in SD:/filer/ExtData/<date>/00001410/arc._
   * using [Mr Cheeze's Extdata dump](https://dl.dropboxusercontent.com/u/183608682/extdata_dump.zip)
     1. _Download the archive and extract it into your /3ds folder._
     2. _Launch HBL, select extdata dump > "Dump all extdata to sd card" and let it do its job._
-    3. _Your files are located into "<extdata_dump.3dsx folder>/dumps/00001410/arc"._
-2. Keep the "arc" folder, in which you'll find a bunch of files with hexadecimal names.
+    3. _Your files will be located into "<extdata_dump.3dsx folder>/dumps/00001410/arc"._
+
+2. Keep the "arc" folder, in which you'll find a bunch of files with hexadecimal names. Stick your SD card in your computer or use Nintendo's microSD management app to transfer it.
 
 ###Uncompressing files
-1. Download SciresM's [Shuffle Unpacker](https://github.com/supercarotte/Pokemon-Shuffle-Unpacker/releases/download/v1.2.1/Release.7z) and extract the archive somewhere.
-2. Launch Pokemon Shuffle Unpacker.exe and uncheck "Rename known files" option or the program will crash.
-2. Alt+clic Open button and select your arc folder or DecryptedRomFS folder, then click Go and let it do its magic.
+1. Download my fork of SciresM's [Shuffle Unpacker](https://github.com/supercarotte/Pokemon-Shuffle-Unpacker/releases/download/v1.2.1.2/Release.7z).
+2. Extract the archive somewhere and launch Pokemon Shuffle Unpacker.exe.
+2. Alt+clic Open button and select your arc folder or DecryptedRomFS folder (or drag&drop it), then click Go and let it do its magic.
 3. Now your folder has been populated by a lot of folders, each containing a lot of files.
 
 ###Find needed files
 Latest release of PSSE only needs files from the "Configuration Tables (B6680000)" folder. 
-This folder contains a bunch of files that haven't been named or given an extension because we disabled the "rename known files" option, but we can find their name by opening them in an Hex editor (such as [HxD](https://mh-nexus.de/en/hxd/), it starts at 0x40). Also, the files are sorted in alphabetical order even though they haven't been renamed.
+Most files should have an understandable name if you checked "Rename Known Files" option. Files that haven't been renamed, you can find their name by opening them in an Hex editor (such as [HxD](https://mh-nexus.de/en/hxd/), it starts at 0x40).
 
-Here are the files you need to copy and rename into your "resources" folder to update to v1.3.13 of the game:
+For example, here are the numbers corresponding to the resources files needed, in dumps from v1.3.13 of the game:
 * 18 : pokemonAbility.bin
 * 20 : pokemonData.bin
 * 21 : pokemonLevel.bin
@@ -63,4 +68,4 @@ Here are the files you need to copy and rename into your "resources" folder to u
 * 27 : stageDataEvent.bin
 * 28 : stageDataExtra.bin
 
-(Megastone.bin hasn't been updated since v1.3.0 so it's only present in the game's cxi, but this also means you don't need to update it)
+(Megastone.bin hasn't been updated since v1.3.0 so it's only present in the game's .cxi, but this also means you don't need to update it)
