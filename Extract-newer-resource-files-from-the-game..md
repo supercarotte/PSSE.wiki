@@ -30,7 +30,7 @@ Resource files can be obtained from 2 locations:
 2. Decrypt that cxi with [Asia81's tool](http://pastebin.com/A1s8cmsD).
   1. _in the archive, launch PackHack/Setup.exe to be able to use the tool,_
   2. _then put the game's cxi in the PackHack folder and launch HackingToolkit3DS.exe_
-  3. _type "cxi" then "0004000000141000"
+  3. _type "cxi" then "0004000000141000"._
 3. Keep the "DecryptedRomFS" folder, in which you'll find a bunch of files with hexadecimal names. Stick your SD card in your computer or use Nintendo's microSD management app to transfer it.
 
 ####Extdata
@@ -58,7 +58,7 @@ Resource files can be obtained from 2 locations:
 
 ###Find needed files
 Latest release of PSSE only needs files from the "Configuration Tables (B6680000)" folder. 
-Most files should have an understandable name if you checked "Rename Known Files" option. Files that haven't been renamed, you can find their name by opening them in an Hex editor (such as [HxD](https://mh-nexus.de/en/hxd/), it starts at 0x40).
+Most files should have an understandable name if you checked "Rename Known Files" option. Files that haven't been renamed, you can find their name by opening them in an Hex editor (such as [HxD](https://mh-nexus.de/en/hxd/), it's usually written in the file's header).
 
 For example, here are the numbers corresponding to the resources files needed, in dumps from v1.3.13 of the game:
 * 18 : pokemonAbility.bin
