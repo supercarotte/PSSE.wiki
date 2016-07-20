@@ -5,13 +5,14 @@ PSSE works with a folder named "resources" in its directory:
 * If there is no such folder or if files are missing, it creates it and populates it with copies of its built-in files.
 * If such folder exists, PSSE will create its databases from the files present instead of using the built-in ones.
 
-The contents of this folder are susceptible to change with each version of PSSE. The _1.3.13_ version contains:
+The contents of this folder are susceptible to change with each version of PSSE. The _1.3.15_ version contains:
 * **MegaStone.bin**: lists every megastone in the game and the pokemon they are destined to.
+* **MissionCard.bin** : contains a list of available cards and missions for each card.
 * **pokemonAbility.bin**: lists every skills and infos about them (such as skill exp needed for each skill level)
 * **pokemonData.bin**: lists every pokemon and every info about them (type, talent, BP,...)
 * **pokemonLevel.bin**: lists exp needed for each level and BP.
 * **stageData.bin**: lists Normal stages.
-* **stageDataEvent.bin**: lists Event stages.
+* **stageDataEvent.bin**: lists current Event stages.
 * **stageDataExtra.bin**: lists Expert stages.
 
 _tl,dr: PSSE uses files from the game to get stuff like the list of stages and pokemons. Each release is packed with the latest version of these files at the moment of their release but you may want to update them manually, so here's how you do:_
@@ -60,7 +61,8 @@ Resource files can be obtained from 2 locations:
 Latest release of PSSE only needs files from the "Configuration Tables (B6680000)" folder. 
 Most files should have an understandable name if you checked "Rename Known Files" option. Files that haven't been renamed, you can find their name by opening them in an Hex editor (such as [HxD](https://mh-nexus.de/en/hxd/), it's usually written in the file's header).
 
-For example, here are the numbers corresponding to the resources files needed, in dumps from v1.3.13 of the game:
+For example, here are the numbers corresponding to the resources files needed, in dumps from v1.3.15 of the game:
+* 12 : missionCard.bin
 * 18 : pokemonAbility.bin
 * 20 : pokemonData.bin
 * 21 : pokemonLevel.bin
