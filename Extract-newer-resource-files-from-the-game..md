@@ -1,9 +1,9 @@
 # Update resource files
 
-## Resource folder
+## "resources" folder
 PSSE works with a bunch of resource files, which need to be updated with every update of the game.
 My releases always contain the latest resource files at the time I publish them, but the games gets updates more often than PSSE so you may want to update them manually.
-To do so, just create a folder in the same directory as PSSE.exe and put the resource files in it, PSSE will use them instead of its built-in ones.
+To do so, just create a folder named **resources** in the same directory as PSSE.exe and put the resource files in it, PSSE will use them instead of its built-in ones.
 
 The contents of this folder are susceptible to change with each version of PSSE. The latest (_1.4.7_) version contains:
 * **MegaStone.bin**: lists every megastone in the game and the pokemon they are destined to.
@@ -36,7 +36,7 @@ Resource files can be obtained from 2 locations:
   1. _in the archive, launch PackHack/Setup.exe to be able to use the tool,_
   2. _then put the game's cxi in the PackHack folder and launch HackingToolkit3DS.exe_
   3. _type "cxi" then "0004000000141000"._
-3. Keep the "DecryptedRomFS" folder, in which you'll find a bunch of files with hexadecimal names.
+3. Keep the "ExtractedRomFS" folder, in which you'll find a bunch of files with hexadecimal names.
 
 #### From extdata
 1. Dump the game's extdata
