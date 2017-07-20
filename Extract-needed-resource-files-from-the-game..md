@@ -37,12 +37,13 @@ Resource files can be obtained from 2 locations:
 5. Navigate to `content`
 6. Press (A) on the .tmd file to select it, then select “TMD file options…”, then select “Build CIA (standard)”. This will output the game's .cia in `/gm9/out` on your SD card.
 > While on “TMD file options…” menu you can select “Show title info” to check that you selected the correct title. If you see Pokemon Shuffle's icon you're good to go.
-7. Copy the game's .cia from `/gm9/out` on your SD card to your computer and rename it to something simpler like `shuffle.cia`
-8. Decrypt that cxi with [Asia81's tool](http://pastebin.com/A1s8cmsD).
+7. Power down your console (R+Start) and insert your SD card into your computer. 
+8. Copy the game's .cia from `/gm9/out` on your SD card to your computer and rename it to something simpler like `shuffle.cia`
+9. Decrypt that cia with [Asia81's tool](http://pastebin.com/A1s8cmsD).
    1. _in the archive, launch PackHack/Setup.exe  to be able to use the tool (you only need to do this once),_
    2. _then put the game's cia in the PackHack folder and launch HackingToolkit3DS.exe_
    3. _type `CE` then `shuffle.cia` (or whatever you named your cia file)._
-9. Keep only the `ExtractedRomFS` folder, in which you'll find a bunch of files with hexadecimal names.
+10. Keep only the `ExtractedRomFS` folder, in which you'll find a bunch of files with hexadecimal names.
 
 #### From extdata
 1. Dump the game's extdata
