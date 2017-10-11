@@ -74,7 +74,6 @@ Resource files can be obtained from 2 locations:
 ### Find needed files
 Latest release of PSSE only needs files from the "Configuration Tables (B6680000)" and "Message_US (F0540012)" folders. 
 Some files will be renamed already if you left the "Rename Known Files" option checked. Files that haven't been renamed, you can find their name by opening them in an Hex editor (such as [HxD](https://mh-nexus.de/en/hxd/), it's usually written in the file's first few lines).
-![HxD example](https://i.imgur.com/50c5I0T.png)
 
 If a file is not present in Extdata, that means it hasn't been updated since the last "big" update. Skip them if there wasn't any "big" (downloaded via eshop) release since PSSE's last release, otherwise you need to dump and extract the game's .cia to find them.
 
