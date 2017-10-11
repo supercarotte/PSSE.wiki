@@ -16,17 +16,20 @@ To do so, just create a folder named `resources` in the same directory as PSSE.e
 * **stageDataEvent.bin**: lists current Event stages.
 * **stageDataExtra.bin**: lists Expert stages.
 * **Pokedex_US.bin**: contains a lot of strings from the game, mostly here to give the descriptions of each skill.
+* **PokeLoad.bin**: lists which stages can be randomly picked in Survival mode depending on the step you're on.
 
 > Make sure the files you put in your `resources` folder are correctly named, or PSSE won't recognize them.
 
-_tl,dr: PSSE uses files from the game to get stuff like the list of stages and pokemons. Each release is packed with the latest version of these files at the moment of their release but you may want to update them manually, so here's how you do:_
+_tl,dr: PSSE uses files from the game. Each release is packed with the latest version of these files at their time, but if you want to work properly on higher versions of the game you'll need to fetch them manually. Here's how you do:_
 
 ## Update instructions
 
 ### Extract files
 Resource files can be obtained from 2 locations:
-* **The game's .cia** contains files from the last "big" update (downloaded from eshop, updates first or second digit of version number):
+* **The game's .cia** contains files from the last "big" update (downloaded from eshop, updates first or second digit of version number)
 * **Extdata** contains files from the latest update (in-game update, only changes the last digit of version number) _that differ from the latest "big" update_ (added or changed).
+
+> Unless a version 1.5 or higher has been released for Shuffle you won't need to extract files from the .cia, so chances are you should take a look at the "From extdata" section instead.
 
 #### From game's .cia
 > You'll need to have Luma3DS 8.0+ correctly installed on your 3DS for this, check [3ds.guide](http://3ds.guide) if you don't know where to get started on this. The following instructions have been taken from [here](https://3ds.guide/godmode9-usage) (_Dumping a Title_ section).
@@ -71,7 +74,8 @@ Resource files can be obtained from 2 locations:
 ### Find needed files
 Latest release of PSSE only needs files from the "Configuration Tables (B6680000)" and "Message_US (F0540012)" folders. 
 Some files will be renamed already if you left the "Rename Known Files" option checked. Files that haven't been renamed, you can find their name by opening them in an Hex editor (such as [HxD](https://mh-nexus.de/en/hxd/), it's usually written in the file's first few lines).
+![HxD example](https://i.imgur.com/50c5I0T.png)
 
 If a file is not present in Extdata, that means it hasn't been updated since the last "big" update. Skip them if there wasn't any "big" (downloaded via eshop) release since PSSE's last release, otherwise you need to dump and extract the game's .cia to find them.
 
-For example, in the game's 1.4.7 extdata you'll find most resource files except for 3 : `Megastone.bin` and `PokemonLevel.bin` weren't updated since v1.4.0 and `MissionCard.bin` is present but unrenamed (open `Configuration Tables (B6680000)/07` in HxD, you'll see `M.i.s.s.i.o.n.C.a.r.d` written in the top lines of the right column).
+For example, in the game's 1.4.7 extdata you'll find most resource files except for 3 : `Megastone.bin` and `PokemonLevel.bin` weren't updated since v1.4.0 and `MissionCard.bin` is present but unrenamed (open `Configuration Tables (B6680000)/07` in HxD, you'll see `MissionCard` written in the top lines of the right column).
